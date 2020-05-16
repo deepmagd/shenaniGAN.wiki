@@ -9,7 +9,7 @@
 Extracts observations from free text reports in three stages:
 1) **Mention extraction**
 2) **Mention classification**: Either negative (no evidence for observation), uncertain observation, or positive (mention of observation)
-3) **Mention aggregation**: Positive label (1), uncertain label - if no positive and at least one uncertain mention (-1), negative label (0), or no mention / observation ('blank')
+3) **Mention aggregation**: Positive label (1) - observed, uncertain label - if no positive and at least one uncertain mention (-1), negative label (0) - actively not observed, or no mention / observation ('blank')
 
 There is also a "no finding" column which is assigned 1 if nothing is identified as positive or uncertain
 
